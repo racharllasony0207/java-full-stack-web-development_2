@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  
+  <title>Login - User Auth</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="centered">
+  <main class="card" aria-labelledby="login-heading">
+    <h2 id="login-heading">Login</h2>
+     
+    
+    <form id="loginForm" action="../auth/login.php" method="post" novalidate>
+      <div>
+        <label for="identifier">Username or Email</label>
+        <input
+          id="identifier"
+          name="identifier"
+          type="text"
+          placeholder="username or email"
+          autocomplete="username"
+          required
+        />
+      </div>
+
+      <div>
+        <label for="password">Password</label>
+        <input
+          id="password"
+          name="password"
+          type="password"
+          placeholder="password"
+          autocomplete="current-password"
+          required
+        />
+      </div>
+
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p style="margin-top:12px;">
+      Don't have an account?
+      <a href="register.html">Sign up</a>
+    </p>
+    
+</form>
+</main>
+
+  <script src="js/scripts.js"></script>
+  <link rel="login.php" href="login.php">
+</body>
+</html>
